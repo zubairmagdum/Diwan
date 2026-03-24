@@ -1,0 +1,57 @@
+#!/bin/bash
+cd ~/projects/diwan
+source <(grep -v '^#' .env.local | sed 's/^/export /' | sed 's/"//g')
+
+echo "=== Processing Mirqat al-Mafatih ==="
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-01.pdf" --title "Mirqat al-Mafatih Vol. 1" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-03.pdf" --title "Mirqat al-Mafatih Vol. 3" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-04.pdf" --title "Mirqat al-Mafatih Vol. 4" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-05.pdf" --title "Mirqat al-Mafatih Vol. 5" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-06.pdf" --title "Mirqat al-Mafatih Vol. 6" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-07.pdf" --title "Mirqat al-Mafatih Vol. 7" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-08.pdf" --title "Mirqat al-Mafatih Vol. 8" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-09.pdf" --title "Mirqat al-Mafatih Vol. 9" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-10.pdf" --title "Mirqat al-Mafatih Vol. 10" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-11.pdf" --title "Mirqat al-Mafatih Vol. 11" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/Mirqat/"Mirqat Al-Mafatih Sharh Mishkat Al-Masabih-12.pdf" --title "Mirqat al-Mafatih Vol. 12" --author "Mulla Ali al-Qari" --category hadith --language ar
+
+echo ""
+echo "=== Processing Nadhratul Naeem ==="
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"Nudra tul Nauem.pdf" --title "Nadhrat al-Na'im Vol. 1" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 2.pdf" --title "Nadhrat al-Na'im Vol. 2" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 3.pdf" --title "Nadhrat al-Na'im Vol. 3" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 4.pdf" --title "Nadhrat al-Na'im Vol. 4" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 5.pdf" --title "Nadhrat al-Na'im Vol. 5" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 6.pdf" --title "Nadhrat al-Na'im Vol. 6" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 7.pdf" --title "Nadhrat al-Na'im Vol. 7" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 8.pdf" --title "Nadhrat al-Na'im Vol. 8" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 9.pdf" --title "Nadhrat al-Na'im Vol. 9" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 10.pdf" --title "Nadhrat al-Na'im Vol. 10" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 11.pdf" --title "Nadhrat al-Na'im Vol. 11" --author "Various Scholars" --category tasawwuf --language ar
+
+node scripts/process-book.js ~/Desktop/"Islamic Books"/"Nadhratul Naeem"/"نضرة النعيم 12.pdf" --title "Nadhrat al-Na'im Vol. 12" --author "Various Scholars" --category tasawwuf --language ar
+
+echo ""
+echo "=== ALL DONE ==="

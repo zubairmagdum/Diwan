@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap');
+
+:root {
+  --forest: #1A3A2E;
+  --forest-mid: #2B5C47;
+  --cream: #F5F0E8;
+  --cream-dark: #EDE7D9;
+  --gold: #9C7A3C;
+  --gold-light: #C4A265;
+  --near-black: #0E1A13;
+  --ink-soft: #4A4740;
+  --mist: #7A9E90;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Jost', 'Gill Sans', Futura, system-ui, sans-serif;
+  font-weight: 300;
+  background-color: var(--cream);
+  color: var(--ink-soft);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(26, 58, 46, 0.15);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--cream-dark);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--mist);
+}
+
+/* Animations */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.7; }
+}
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+}
+.animate-spin {
+  animation: spin 0.8s linear infinite;
+}
+.animate-pulse-soft {
+  animation: pulse-soft 1.5s ease-in-out infinite;
+}
+
+/* Typography overrides */
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  color: var(--forest);
+}
+
+/* Form elements */
+input, select, textarea {
+  font-family: 'Jost', system-ui, sans-serif;
+  font-weight: 300;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--forest-mid) !important;
+}
